@@ -1,0 +1,53 @@
+﻿@using EduHomeByAxmedov.ViewModels.CoursesViewModels
+@model CourseUpdateVM
+
+<div class="container">
+    <h2>Update Course</h2>
+    <form method="post" enctype="multipart/form-data">
+        <div asp-validation-summary="All" class="text-danger"></div>
+
+        <div class="form-group">
+            <label>Title</label>
+            <input class="form-control" asp-for="Title" />
+            <span asp-validation-for="Title" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Description</label>
+            <textarea class="form-control" asp-for="Description"></textarea>
+            <span asp-validation-for="Description" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Price</label>
+            <input class="form-control" asp-for="Price" />
+            <span asp-validation-for="Price" class="text-danger"></span>
+        </div>
+
+ 
+        <div class="form-group">
+            <label>Existing Images</label><br />
+            @if (Model.ImageUrls != null && Model.ImageUrls.Any())
+            {
+                foreach (var imgUrl in Model.ImageUrls)
+                {
+                    <img src="@imgUrl" width="50" height="50" style="margin-right:5px;" />
+                    <input type="hidden" name="ImageUrls" value="@imgUrl" />
+                }
+            }
+            else
+            {
+                <p>No existing images.</p>
+            }
+        </div>
+
+        <div class="form-group">
+            <label>New Images</label>
+            <input type="file" asp-for="Images" multiple class="form-control" />
+            <span asp-validation-for="Images" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

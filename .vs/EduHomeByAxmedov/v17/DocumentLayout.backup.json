@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\models\\coursestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\models\\coursestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|c:\\users\\student\\source\\repos\\eduhomebyaxmedov\\eduhomebyaxmedov\\eduhomebyaxmedov.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A442782-D9D4-41BE-8196-213520BB5AA9}|EduHomeByAxmedov\\EduHomeByAxmedov.csproj|solutionrelative:eduhomebyaxmedov\\eduhomebyaxmedov.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 844,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "EduHomeByAxmedov\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T11:55:14.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "EduHomeByAxmedov\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T11:55:06.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "EduHomeByAxmedov\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T11:46:15.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseStudent.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Models\\CourseStudent.cs",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\Models\\CourseStudent.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Models\\CourseStudent.cs",
+              "RelativeToolTip": "EduHomeByAxmedov\\Models\\CourseStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T11:00:24.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Program.cs",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Program.cs",
+              "RelativeToolTip": "EduHomeByAxmedov\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:55:32.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\appsettings.json",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\appsettings.json",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\appsettings.json",
+              "RelativeToolTip": "EduHomeByAxmedov\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T10:54:02.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Models\\Course.cs",
+              "RelativeToolTip": "EduHomeByAxmedov\\Models\\Course.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wA0AAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:35:59.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\Models\\Student.cs",
+              "RelativeToolTip": "EduHomeByAxmedov\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T10:33:28.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EduHomeByAxmedov.csproj",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\EduHomeByAxmedov.csproj",
+              "RelativeDocumentMoniker": "EduHomeByAxmedov\\EduHomeByAxmedov.csproj",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\EduHomeByAxmedov\\EduHomeByAxmedov\\EduHomeByAxmedov.csproj",
+              "RelativeToolTip": "EduHomeByAxmedov\\EduHomeByAxmedov.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T10:32:35.993Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
